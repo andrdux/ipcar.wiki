@@ -44,6 +44,7 @@
 
 1.1. Go to _http://web_site_domain/management_
 
-1.2. Login as administrator
-`	Email: admin@admin.com`
-	`Password: 1`
+1.2. Login as administrator  
+
+Email: admin@admin.com  
+Password: 1  
