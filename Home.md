@@ -1,8 +1,6 @@
 # Server requirements:
-	-	PHP 5 or higher
-	-	MySQL 5.3 or higher
-
-
+* PHP 5 or higher
+* MySQL 5.3 or higher
 
 # Installation steps:
 
@@ -18,7 +16,6 @@
 
 
 2. Update configuration in /sources/init.php file
-
 
 	2.1.  For english version: 
                  `$configuration->lang = "eng";`
