@@ -4,59 +4,63 @@
 
 # Installation steps:
 
-1. Execute MySQL database scripts.
+## Execute MySQL database scripts.
 
-	1.1. 	For English version execute /database/eng/structure/database.sql  
-		For Russian version execute /database/rus/structure/database.sql  
+### Create structure of the database  
 
-	1.2.	For English version execute all scripts from folder /database/eng/data  
-		For Russian version execute all scripts from folder /database/rus/data  
+For English version execute /database/eng/structure/database.sql  
 
-  _Database with name "ipcar" should be created_  
+For Russian version execute /database/rus/structure/database.sql  
 
 
-2. Update configuration in /sources/init.php file  
+### Import data to the database  
 
-	2.1.  For English version:  
+For English version execute all scripts from folder /database/eng/data  
 
-$configuration->lang = "eng";
+For Russian version execute all scripts from folder /database/rus/data  
 
-	      For Russian version:  
+## Update configuration in /sources/init.php file  
 
-$configuration->lang = "rus";
+### Set the language of the website:  
 
+For English version: $configuration->lang = "eng";  
 
-	2.2. Update name and url of the website:  
+For Russian version: $configuration->lang = "rus";  
 
-`$configuration->wwwroot = 'http://www.siteroot.com';`  
+### Update name and url of the website:  
 
-`$configuration->siteName = 'siteroot.com';`  
+$configuration->wwwroot = 'http://www.siteroot.com';  
 
+$configuration->siteName = 'siteroot.com';  
 
-	2.3. Update email addresses:  
+### Update email addresses:  
 
-`$configuration->supportEmail = 'support@siteroot.com';`  
-
-`$configuration->contactEmail = 'contact@siteroot.com';`
-
-
-	2.4. Configure connection to the database:  
+$configuration->supportEmail = 'support@siteroot.com';
   
-	     `$db = array(  
-	      "type" => 'mysql',  
-	      "host" => 'localhost',  
-	      "port" => "",  
-	      "name" => 'dbname',  
-	      "user" => 'dbuser',  
-	      "pass" => 'dbpassword'  
-	    );`  
+$configuration->contactEmail = 'contact@siteroot.com';  
+
+### Configure connection to the database:  
+$db = array(  
+
+"type" => 'mysql',  
+
+"host" => 'localhost',  
+
+"port" => "",  
+
+"name" => 'dbname', 
+
+"user" => 'dbuser',  
+
+"pass" => 'dbpassword'  
+
+);  
 
 
 # Access management console:
+1. Go to _http://web_site_domain/management_  
 
-1.1. Go to _http://web_site_domain/management_
-
-1.2. Login as administrator:  
+2. Login as administrator:  
 
 * Email: admin@admin.com
 * Password: 1
