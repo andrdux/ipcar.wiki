@@ -18,18 +18,26 @@
 2. Update configuration in /sources/init.php file  
 
 	2.1.  For english version:  
+
                  `$configuration->lang = "eng";`  
+
 	      For russian version:  
+
                  `$configuration->lang = "rus";`  
 
+
 	2.2. Update name and url of the website:  
+
 	     `$configuration->wwwroot = 'http://www.siteroot.com';`  
+
 	     `$configuration->siteName = 'siteroot.com';`  
+
 
 	2.3. Update email addresses:  
 
-`$configuration->supportEmail = 'support@siteroot.com';  
-$configuration->contactEmail = 'contact@siteroot.com';`  
+`$configuration->supportEmail = 'support@siteroot.com';`  
+
+`$configuration->contactEmail = 'contact@siteroot.com';`
 
 
 	2.4. Configure connection to the database:  
@@ -48,7 +56,7 @@ $configuration->contactEmail = 'contact@siteroot.com';`
 
 1.1. Go to _http://web_site_domain/management_
 
-1.2. Login as administrator  
+1.2. Login as administrator:  
 
 * Email: admin@admin.com
 * Password: 1
