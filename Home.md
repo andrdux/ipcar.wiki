@@ -4,7 +4,7 @@
 
 # Installation steps:
 
-1. Execute MYSQL database scripts.
+1. Execute MySQL database scripts.
 
 	1.1. 	For english version execute /database/eng/structure/database.sql
 		For russian version execute /database/rus/structure/database.sql		
@@ -43,7 +43,7 @@
 
 # Access management console:
 
-1.1. Go to _<web site root>/management_
+1.1. Go to _http://web_site_domain/management_
 
 1.2. Login as administrator
 	_Email: admin@admin.com_
