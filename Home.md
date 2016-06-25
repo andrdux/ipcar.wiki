@@ -27,18 +27,22 @@
 	     `$configuration->siteName = 'siteroot.com';`  
 
 	2.3. Update email addresses:  
-	     * `$configuration->supportEmail = 'support@siteroot.com';`  
-             * `$configuration->contactEmail = 'contact@siteroot.com';`  
+
+	      `$configuration->supportEmail = 'support@siteroot.com';  
+              $configuration->contactEmail = 'contact@siteroot.com';`  
+
 
 	2.4. Configure connection to the database:  
-	     `$db = array(
-	      "type" => 'mysql',
-	      "host" => 'localhost',
-	      "port" => "",
-	      "name" => 'dbname',
-	      "user" => 'dbuser',
-	      "pass" => 'dbpassword'
-	    );`
+  
+	     `$db = array(  
+	      "type" => 'mysql',  
+	      "host" => 'localhost',  
+	      "port" => "",  
+	      "name" => 'dbname',  
+	      "user" => 'dbuser',  
+	      "pass" => 'dbpassword'  
+	    );`  
+
 
 # Access management console:
 
