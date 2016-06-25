@@ -46,5 +46,5 @@
 
 1.2. Login as administrator  
 
-Email: admin@admin.com  
-Password: 1  
+`Email: admin@admin.com  `
+`Password: 1  `
