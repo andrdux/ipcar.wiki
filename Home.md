@@ -6,31 +6,31 @@
 
 1. Execute MySQL database scripts.
 
-	1.1. 	For english version execute /database/eng/structure/database.sql  
-		For russian version execute /database/rus/structure/database.sql  
+	1.1. 	For English version execute /database/eng/structure/database.sql  
+		For Russian version execute /database/rus/structure/database.sql  
 
-	1.2.	For english version execute all scripts from folder /database/eng/data  
-		For russian version execute all scripts from folder /database/rus/data  
+	1.2.	For English version execute all scripts from folder /database/eng/data  
+		For Russian version execute all scripts from folder /database/rus/data  
 
   _Database with name "ipcar" should be created_  
 
 
 2. Update configuration in /sources/init.php file  
 
-	2.1.  For english version:  
+	2.1.  For English version:  
 
-                 `$configuration->lang = "eng";`  
+`$configuration->lang = "eng";`  
 
-	      For russian version:  
+	      For Russian version:  
 
-                 `$configuration->lang = "rus";`  
+`$configuration->lang = "rus";`  
 
 
 	2.2. Update name and url of the website:  
 
-	     `$configuration->wwwroot = 'http://www.siteroot.com';`  
+`$configuration->wwwroot = 'http://www.siteroot.com';`  
 
-	     `$configuration->siteName = 'siteroot.com';`  
+`$configuration->siteName = 'siteroot.com';`  
 
 
 	2.3. Update email addresses:  
