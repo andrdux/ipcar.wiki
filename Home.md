@@ -27,8 +27,8 @@
 	     `$configuration->siteName = 'siteroot.com';`
 
 	2.3. Update email addresses:
-	     `$configuration->supportEmail = 'support@siteroot.com';`
-	     `$configuration->contactEmail = 'contact@siteroot.com';`
+	     * `$configuration->supportEmail = 'support@siteroot.com';`
+             * `$configuration->contactEmail = 'contact@siteroot.com';`
 
 	2.4. Configure connection to the database:
 	     `$db = array(`
@@ -46,5 +46,5 @@
 1.1. Go to _http://web_site_domain/management_
 
 1.2. Login as administrator
-	_Email: admin@admin.com_
-	_Password: 1_
+`	Email: admin@admin.com`
+	`Password: 1`
