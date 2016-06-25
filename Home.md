@@ -31,14 +31,14 @@
              * `$configuration->contactEmail = 'contact@siteroot.com';`  
 
 	2.4. Configure connection to the database:  
-	     `$db = array(`
-	      `"type" => 'mysql',`
-	      `"host" => 'localhost',`
-	      `"port" => "",`
-	      `"name" => 'dbname',`
-	      `"user" => 'dbuser',`
-	      `"pass" => 'dbpassword'`
-	    `);`
+	     `$db = array(
+	      "type" => 'mysql',
+	      "host" => 'localhost',
+	      "port" => "",
+	      "name" => 'dbname',
+	      "user" => 'dbuser',
+	      "pass" => 'dbpassword'
+	    );`
 
 # Access management console:
 
@@ -46,5 +46,6 @@
 
 1.2. Login as administrator  
 
-`Email: admin@admin.com  `
-`Password: 1  `
+`Email: admin@admin.com  
+Password: 1`  
+
