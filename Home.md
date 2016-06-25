@@ -19,11 +19,11 @@
 
 	2.1.  For English version:  
 
-`$configuration->lang = "eng";`  
+$configuration->lang = "eng";
 
 	      For Russian version:  
 
-`$configuration->lang = "rus";`  
+$configuration->lang = "rus";
 
 
 	2.2. Update name and url of the website:  
